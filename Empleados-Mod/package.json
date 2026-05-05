@@ -1,0 +1,13 @@
+{
+  "name": "empleados-mod",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "hola a todos como estan espero que bien, este es el modulo de empleados",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
